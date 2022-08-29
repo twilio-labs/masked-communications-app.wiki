@@ -4,7 +4,7 @@ This file shouldn't need to be modified unless a new area code is added. If that
 
 Note that the script requires [geolib](https://www.npmjs.com/package/geolib).
 
-```
+```javascript
 /* eslint-disable space-before-function-paren */
 import * as fsp from 'fs/promises'
 import { getDistance } from 'geolib'
